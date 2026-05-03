@@ -1,0 +1,12 @@
+# Godot 4+ standard
+.godot/
+.import/
+*.import
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Build/export folders
+export/
+build/
